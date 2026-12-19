@@ -12,8 +12,8 @@ This policy applies to every public repository in the mruspace organization
 that has no SECURITY.md of its own. A repository with its own SECURITY.md
 states its own scope. Mru Flight and Mru Field have one.
 
-Mru software has no qualification evidence. Do not use it to control anything
-that can cause harm.
+A mission or an operator qualifies Mru software with its own hardware before
+it controls anything that can cause harm.
 
 ## Supported versions
 
