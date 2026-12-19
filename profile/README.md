@@ -21,11 +21,10 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/mruspace/flight">flight</a> ·
-  <a href="https://github.com/mruspace/field">field</a> ·
-  <a href="https://github.com/mruspace/dusk">dusk</a> ·
-  <a href="https://github.com/mruspace/docs">docs</a> ·
-  <a href="https://github.com/mruspace/whitepaper">whitepaper</a> ·
-  <a href="https://github.com/mruspace/website">website</a> ·
+  <a href="https://mru.space/field/">Mru Field</a> ·
+  <a href="https://mru.space/flight/">Mru Flight</a> ·
+  <a href="https://mru.space/secure/">Mru Secure</a> ·
+  <a href="https://mru.space/research/">Research</a> ·
+  <a href="https://docs.mru.space/">Docs</a> ·
   <a href="mailto:contact@mru.space">contact@mru.space</a>
 </p>
